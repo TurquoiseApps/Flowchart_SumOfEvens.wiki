@@ -1,5 +1,5 @@
 ## Task
-Given a positive integer number N. This flowchart calculates and prints the sum of all even numbers to N (inclusive).
+Given a positive integer number N. This flowchart calculates and prints the sum of all even numbers to N (inclusive). The program is user-friendly.
 ![Screen 1](https://www.proofro.com/other/Flowcharts/2/1.png)
 
 ## Software 
