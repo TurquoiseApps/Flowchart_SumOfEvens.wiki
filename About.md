@@ -5,6 +5,7 @@ Given a positive integer number N. This chart calculates and prints the sum of a
 ## Software 
 This flowchart is programmed by Flowgorithm.
 
-## Screenshots
+## Screenshot
+![Screen 1](https://www.proofro.com/other/Flowcharts/2/2.png)
 
 
