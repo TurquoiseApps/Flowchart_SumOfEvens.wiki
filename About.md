@@ -9,4 +9,4 @@ This flowchart is programmed by Flowgorithm.
 ![Screen 1](https://www.proofro.com/other/Flowcharts/2/2.png)
 
 ## Download
-[Click and clone code](https://github.com/TurquoiseApps/Flowchart_SumOfEvens)
+[Click and clone the code](https://github.com/TurquoiseApps/Flowchart_SumOfEvens)
