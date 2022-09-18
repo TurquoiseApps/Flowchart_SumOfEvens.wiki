@@ -1,6 +1,6 @@
 ## Task
 Given a positive integer number N. This chart calculates and prints the sum of all even numbers to N (inclusive).
-![Screen 1](https:www.proofro.com/other/Flowcharts/2.png)
+![Screen 1](https://www.proofro.com/other/Flowcharts/2.png)
 
 ## Software 
 This flowchart is programmed by Flowgorithm.
