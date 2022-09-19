@@ -3,7 +3,7 @@ Given a positive integer number N. This flowchart calculates and prints the sum 
 ![Screen 1](https://www.proofro.com/other/Flowcharts/2/1.png)
 
 ## Software 
-This flowchart is programmed by Flowgorithm.
+This flowchart is programmed by Flowgorithm. [Download Flowgorithm](http://www.flowgorithm.org/download/index.html)
 
 ## Screenshot
 ![Screen 1](https://www.proofro.com/other/Flowcharts/2/2.png)
